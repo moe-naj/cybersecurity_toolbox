@@ -4,7 +4,7 @@ title: Cybersecurity Toolbox
 date: '2026-03-24 15:08:00.000'
 from_notion: https://app.notion.com/p/Cybersecurity-Toolbox-32de74c00d7f80adbfcecf0424b2b0e7
 author: Moe
-last_edited_time: '2026-11-27 20:29:00.000'
+last_edited_time: '2026-12-03 19:58:00.000'
 ---
  | **Tool** | **Details** | 
  | ---- | ---- | 
@@ -69,6 +69,7 @@ last_edited_time: '2026-11-27 20:29:00.000'
  | **Cryptography** |  | 
  | bkcrack | A tool that implements the Biham-Kochanski known-plaintext attack to recover the internal decryption keys of a legacy ZipCrypto-encrypted archive, bypassing the need to know or crack the actual password. | 
  | openssl | A command-line toolkit for TLS/SSL and cryptography, commonly used to inspect/debug certificates and server handshakes, generate keys and CSRs, encrypt/decrypt/hash data, and manually connect to TLS services (`s_client`) when tools like `curl `refuse an old protocol. | 
+ | PadBuster | A Perl tool that automates padding oracle attacks — given a ciphertext and a way to detect the server's padding-valid/invalid response, it decrypts the ciphertext and can forge new encrypted values, without ever knowing the key. | 
  | **Database** |  | 
  | DB Browser for SQLite | DB Browser for SQLite is a lightweight GUI tool DFIR analysts use to open and query SQLite databases (common in app/browser artifacts) to quickly inspect tables, run SQL, and extract evidence. | 
  | esedbinfo | A command-line tool from the `libesedb-utils` package that prints an ESE database file's metadata (page size, version, table list, creation info) without exporting or querying any actual row data, useful as a quick sanity/identification check before diving into `esedbexport `or scripted parsing. | 
