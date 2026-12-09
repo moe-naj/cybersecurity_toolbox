@@ -4,7 +4,7 @@ title: Cybersecurity Toolbox
 date: '2026-03-24 15:08:00.000'
 from_notion: https://app.notion.com/p/Cybersecurity-Toolbox-32de74c00d7f80adbfcecf0424b2b0e7
 author: Moe
-last_edited_time: '2026-12-03 19:58:00.000'
+last_edited_time: '2026-12-08 19:19:00.000'
 ---
  | **Tool** | **Details** | 
  | ---- | ---- | 
@@ -186,6 +186,7 @@ last_edited_time: '2026-12-03 19:58:00.000'
  | Zui | The modern Brim desktop app. Main use cases: DFIR, high-volume packer capture analysis, threat hunting, data analytics, and workflow integration. | 
  | **OSINT** |  | 
  | AlienVault OTX | A crowd‑sourced threat intelligence platform where security teams and researchers share and consume IOCs (malicious IPs/domains/URLs/file hashes) plus context like rules and writeups, packaged as “pulses.” It’s used to enrich investigations and alerts, automate hunting/blocking via integrations and APIs with SIEM/SOAR/EDR tools, and follow emerging threats from trusted contributors. | 
+ | cewl | Custom Word List generator is a tool that spiders a website and extracts words to build a custom password-cracking wordlist. | 
  | crt.sh | A public Certificate Transparency search site used to find certificates (and often subdomains/hostnames) issued for a domain by querying CT logs. | 
  | Shodan | Shodan enables security teams to discover internet-facing devices and services across their organization or target scope, identifying vulnerable or misconfigured systems that could be exploited before attackers find them. Shodan is specifically designed to search for Internet-connected devices and systems. | 
  | WhatWeb | A web technology fingerprinting / reconnaissance tool used to identify CMS, frameworks, servers, JS libraries, and other components on a target site. | 
